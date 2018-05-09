@@ -1,1 +1,5 @@
-* [How to Build](https://github.com/knolljs/Bluetooth-Enabled-Audio-Visualizer/wiki/How_to_Build)
+* [Home](https://github.com/knolljs/Bluetooth-Enabled-Audio-Visualizer/wiki)
+* [How to Build](https://github.com/knolljs/Bluetooth-Enabled-Audio-Visualizer/wiki/How-to-Build)
+* [How to Build](https://github.com/knolljs/Bluetooth-Enabled-Audio-Visualizer/wiki/How-to-Build)
+* [How to Build](https://github.com/knolljs/Bluetooth-Enabled-Audio-Visualizer/wiki/How-to-Build)
+* [How to Build](https://github.com/knolljs/Bluetooth-Enabled-Audio-Visualizer/wiki/How-to-Build)
