@@ -1,3 +1,0 @@
-Hardware Design:
-
-Software Design:
