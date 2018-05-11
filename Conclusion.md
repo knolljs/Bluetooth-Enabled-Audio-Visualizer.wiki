@@ -1,1 +1,1 @@
-Write conclusion
+Prior to this project, I had very little experience with bluetooth, the Raspberry Pi, or python. Although it seems like an easy project to recreate, there was a lot of trial and error involved. It taught me a lot about linux machines and how terminal commands work. This project also taught me to be very patient and flexible when it comes to programming.
