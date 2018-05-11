@@ -1,1 +1,1 @@
-blah blah
+The CAVA file monitors the audio port specified, analyzes the audio, and sends data from the Raspberry Pi's Bluetooth to the HC-05. The Arduino then reads the value, updates the color of the next LED based on what range the value falls under and updates the strip. 
