@@ -1,1 +1,1 @@
-blah blah
+After the proper setup procedure has been followed, the system can be easily run. Simply ensure that the Arduino is powered and the correct code is downloaded, type `sudo rfcomm connect 0 XX:XX:XX:XX:XX:XX 1` (replacing "XX:XX:XX:XX:XX:XX" with your HC-05 address) into the Raspberry Pi terminal, double click the main cava executable and select "Execute In Terminal", and play the audio on the Raspberry Pi.
